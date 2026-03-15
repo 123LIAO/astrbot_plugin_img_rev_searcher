@@ -1,0 +1,6 @@
+httpx>=0.23.0
+Pillow>=9.0.0
+selenium>=4.0.0
+pyquery
+requests
+typing_extensions
